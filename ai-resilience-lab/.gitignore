@@ -1,0 +1,12 @@
+# Generated local lab state and evidence
+resilience_lab_containment.json
+resilience_lab_evidence.jsonl
+policy.*.tmp
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.pem
+*.pfx
+*.key
